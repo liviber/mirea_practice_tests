@@ -7,12 +7,12 @@ import sys
 from contextlib import redirect_stdout
 from unittest.mock import patch
 
-import task_1_add_sub as t1
-import task_2_fast_add_binary as t2
-import task_3_fast_add_decimal as t3
-import task_4_multiply_column as t4
-import task_5_karatsuba as t5
-import task_6_division as t6
+import task1 as t1
+import task2 as t2
+import task3 as t3
+import task4 as t4
+import task5 as t5
+import task6 as t6
 
 checks = 0
 

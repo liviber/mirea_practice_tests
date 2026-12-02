@@ -2,7 +2,7 @@ import random
 import sys
 import time
 
-from task_4_multiply_column import multiply_column
+from task4 import multiply_column
 
 DIGITS = frozenset("0123456789")
 KARATSUBA_THRESHOLD = 48  # на коротких числах срезы и рекурсия дороже столбика
